@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guessing Game</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="flex items-center justify-center min-h-screen bg-amber-100">
+
+    <div class="bg-sky-500 text-white rounded-2xl shadow-xl p-6 w-80 md:w-96 transition hover:shadow-2xl">
+      <h1 class="text-center text-2xl font-bold mb-4">Guessing Game</h1>
+
+      <form id="gameForm" class="space-y-4">
+        <label for="guessingNumber" class="block">Enter a number (1-5):</label>
+        <input
+          type="number"
+          id="guessingNumber"
+          min="1"
+          max="5"
+          required
+          class="w-full border rounded-lg p-2 text-black"
+        />
+
+        <button
+          id="check"
+          type="submit"
+          class="w-full bg-sky-600 text-white py-2 rounded-lg hover:bg-sky-700 transition"
+        >
+          Check Result
+        </button>
+      </form>
+
+      <p class="resultText text-center mt-4 text-lg font-semibold"></p>
+      <p class="remainingAttempts text-center mt-2"></p>
+      <p id="score" class="text-center text-lg font-bold mt-3"></p>
+
+      <button
+        id="restart"
+        class="hidden mt-4 w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition"
+      >
+        Restart Game
+      </button>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
